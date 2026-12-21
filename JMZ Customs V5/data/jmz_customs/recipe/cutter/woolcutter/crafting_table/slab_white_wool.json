@@ -1,0 +1,11 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "#jmz_customs:wool_slab",
+        "#jmz_customs:wool_slab"
+    ],
+    "result": {
+        "id": "minecraft:white_wool",
+        "count": 1
+    }
+}

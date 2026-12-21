@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:gray_wool",
+  "result": {
+    "count": 3,
+    "id": "minecraft:gray_carpet"
+  },
+  "group": "cutting_wool"
+}

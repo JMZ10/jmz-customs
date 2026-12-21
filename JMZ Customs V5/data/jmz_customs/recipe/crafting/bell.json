@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "RSR",
+        "RGR"
+    ],
+    "key": {
+        "R": "minecraft:stone",
+        "G": "minecraft:gold_block",
+        "S": "minecraft:stick"
+    },
+    "result": {
+        "id": "minecraft:bell",
+        "count": 1
+    }
+}

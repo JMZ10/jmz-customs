@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:redstone",
+    "B": "minecraft:sand"
+  },
+  "result": {
+    "id": "minecraft:target",
+    "count": 1
+  }
+}

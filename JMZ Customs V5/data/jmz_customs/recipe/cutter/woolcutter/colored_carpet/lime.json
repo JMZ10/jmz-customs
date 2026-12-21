@@ -1,0 +1,16 @@
+{
+	"type": "crafting_shaped",
+	"pattern": [
+		"ccc",
+		"cdc",
+		"ccc"
+	],
+	"key": {
+		"c": "#jmz_customs:carpet",
+        "d": "minecraft:lime_dye"
+	},
+	"result": {
+		"id": "minecraft:lime_carpet",
+        "count": 8
+	}
+}

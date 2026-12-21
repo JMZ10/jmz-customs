@@ -1,0 +1,11 @@
+{
+  "type": "crafting_shapeless",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:map"
+  ],
+  "result": {
+    "id": "minecraft:globe_banner_pattern",
+    "count": 1
+  }
+}

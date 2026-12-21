@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": [
+    "minecraft:pink_banner",
+    "minecraft:pink_bed"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:pink_wool"
+  },
+  "group": "cutting_wool"
+}
