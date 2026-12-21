@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:bamboo",
+  "result": {
+    "count": 1,
+    "id": "minecraft:scaffolding"
+  },
+  "group": "cutting"
+}

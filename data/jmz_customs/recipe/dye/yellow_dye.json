@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "minecraft:water_bucket",
+        "minecraft:yellow_wool"
+    ],
+    "result": {
+        "id": "minecraft:yellow_dye",
+        "count": 4
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:warped_stem",
+  "result": {
+    "count": 1,
+    "id": "minecraft:warped_hyphae"
+  },
+  "group": "cutting_woods"
+}
