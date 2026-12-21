@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": [
+    "minecraft:black_wool_slab",
+    "minecraft:blue_wool_slab",
+    "minecraft:brown_wool_slab",
+    "minecraft:cyan_wool_slab",
+    "minecraft:gray_wool_slab",
+    "minecraft:green_wool_slab",
+    "minecraft:light_blue_wool_slab",
+    "minecraft:light_gray_wool_slab",
+    "minecraft:lime_wool_slab",
+    "minecraft:magenta_wool_slab",
+    "minecraft:orange_wool_slab",
+    "minecraft:pink_wool_slab",
+    "minecraft:purple_wool_slab",
+    "minecraft:red_wool_slab",
+    "minecraft:white_wool_slab",
+    "minecraft:yellow_wool_slab",
+    "minecraft:black_cushion",
+    "minecraft:blue_cushion",
+    "minecraft:brown_cushion",
+    "minecraft:cyan_cushion",
+    "minecraft:gray_cushion",
+    "minecraft:green_cushion",
+    "minecraft:light_blue_cushion",
+    "minecraft:light_gray_cushion",
+    "minecraft:lime_cushion",
+    "minecraft:magenta_cushion",
+    "minecraft:orange_cushion",
+    "minecraft:pink_cushion",
+    "minecraft:purple_cushion",
+    "minecraft:red_cushion",
+    "minecraft:white_cushion",
+    "minecraft:yellow_cushion"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:light_blue_wool_slab"
+  },
+  "group": "cutting_wool_slab"
+}

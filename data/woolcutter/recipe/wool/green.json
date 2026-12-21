@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": [
+    "minecraft:green_banner",
+    "minecraft:green_bed"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:green_wool"
+  },
+  "group": "cutting_wool"
+}

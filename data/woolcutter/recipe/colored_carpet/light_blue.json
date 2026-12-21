@@ -1,0 +1,16 @@
+{
+	"type": "crafting_shaped",
+	"pattern": [
+		"ccc",
+		"cdc",
+		"ccc"
+	],
+	"key": {
+		"c": "#woolcutter:carpet",
+        "d": "minecraft:light_blue_dye"
+	},
+	"result": {
+		"id": "minecraft:light_blue_carpet",
+        "count": 8
+	}
+}
